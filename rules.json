@@ -1,0 +1,12 @@
+[
+  { "id": 1, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "instagram.com/api/v1/direct_v2/threads/*/items/*/seen/", "resourceTypes": ["xmlhttprequest", "fetch", "ping"] } },
+  { "id": 2, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "instagram.com/api/v1/direct_v2/threads/*/items/*/seen", "resourceTypes": ["xmlhttprequest", "fetch", "ping"] } },
+  { "id": 3, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "instagram.com/api/v1/direct_v2/threads/*/seen/", "resourceTypes": ["xmlhttprequest", "fetch", "ping"] } },
+  { "id": 4, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "instagram.com/api/v1/direct_v2/threads/*/seen", "resourceTypes": ["xmlhttprequest", "fetch", "ping"] } },
+  { "id": 5, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "instagram.com/api/v1/stories/reel/seen", "resourceTypes": ["xmlhttprequest", "fetch", "ping"] } },
+  { "id": 6, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "instagram.com/api/v1/media/*/seen/", "resourceTypes": ["xmlhttprequest", "fetch", "ping"] } },
+  { "id": 7, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "instagram.com/api/v1/media/*/seen", "resourceTypes": ["xmlhttprequest", "fetch", "ping"] } },
+  { "id": 8, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "instagram.com/api/v1/web/seen_actions/", "resourceTypes": ["xmlhttprequest", "fetch", "ping"] } },
+  { "id": 9, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "instagram.com/api/v1/media/*/impression/", "resourceTypes": ["xmlhttprequest", "fetch", "ping"] } },
+  { "id": 10, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "instagram.com/api/v1/stories/reel/seen/", "resourceTypes": ["xmlhttprequest", "fetch", "ping"] } }
+]
